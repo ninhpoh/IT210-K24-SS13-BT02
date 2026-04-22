@@ -1,0 +1,15 @@
+Vì sao Hibernate bắt buộc phải có @Id?
+Mỗi Entity trong Hibernate phải có khóa chính (primary key) để định danh duy nhất cho từng bản ghi trong bảng.
+
+Annotation @Id chính là cách bạn nói với Hibernate: “Trường này là khóa chính của bảng”.
+
+Nếu không có @Id, Hibernate không biết cách ánh xạ (mapping) đối tượng Java sang hàng dữ liệu trong DB,
+dẫn đến lỗi “No identifier specified for entity”.
+
+
+Làm thế nào để tên bảng trong DB khác với tên Class
+Mặc định Hibernate sẽ lấy tên class làm tên bảng (ví dụ Medicine → bảng Medicine).
+
+Nếu muốn đổi tên bảng, bạn dùng annotation @Table(name = "medicines").
+
+Như vậy, bạn có thể đặt tên bảng theo quy định (chữ thường, số nhiều) mà không phụ thuộc vào tên class Java.x
